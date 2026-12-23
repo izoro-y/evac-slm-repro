@@ -1,0 +1,22 @@
+{
+  "model-00001-of-00004.safetensors": {
+    "sha256": "17b59873a77007684d0f1b8101653371fef2c1089c952c56782e0deafbb1c228",
+    "size": 4976698672,
+    "pointerSize": 135
+  },
+  "model-00002-of-00004.safetensors": {
+    "sha256": "08e7f78bae282f743ff0b3a8c0fb19706979b5b4e6b763e52cbed24151dcc67f",
+    "size": 4999802720,
+    "pointerSize": 135
+  },
+  "model-00003-of-00004.safetensors": {
+    "sha256": "07edabd13a280d7d5e1a7748d000474638570176976d63ca0d895e61f47a8040",
+    "size": 4915916176,
+    "pointerSize": 135
+  },
+  "model-00004-of-00004.safetensors": {
+    "sha256": "43ba7900889fafba0dee08a7eb2f6e3b058b0b85d4dab1ebbcbc8c651ca6375a",
+    "size": 1168138808,
+    "pointerSize": 135
+  }
+}

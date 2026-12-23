@@ -1,0 +1,876 @@
+
+
+
+
+<!-- This _public page copied by nhcWeb -->
+
+<!-- Used by archived advisories -->
+
+  
+
+
+
+  
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- This _public page copied by nhcWeb -->
+  
+  <title></title>
+  <meta charset="utf-8">
+  <script async="" src="/assets/js/uswds-init.min.js"></script>
+  <link rel="preload" as="style" href="/assets/css/uswds-styles-22f6e7a4a2.min.css" />
+  <link rel="stylesheet" href="/assets/css/uswds-styles-22f6e7a4a2.min.css" type="text/css" />
+  
+  </head>
+<body>
+  <div class="skipheader">
+    <a href="#contents"><img height="1" alt="Skip Navigation Links" src="/css/images/skipgraphic.gif" width="1" border="0"></a>
+  </div>
+  
+  <!-- Top Menu Navigation Section -->
+<div class="altformatcenter">
+  <div class="altformatcontent">
+    <script src="https://www.weather.gov/source/nws/govshutdown.js" defer></script>
+    <div class="altformat">
+      <div class="format-type">
+        <a href="/index.shtml">Home</a>
+      </div>
+      <div class="format-type">
+        <a href="/mobile">Mobile Site</a>
+      </div>
+      <div class="format-type">
+        <a href="?text">Text Version</a>
+      </div>
+      <div class="format-type">
+        <a href="/aboutrss.shtml">RSS</a>
+      </div>
+
+      <div class="local-forecast">
+        <form name="getForecast" id="getForecast" action="https://forecast.weather.gov/zipcity.php" method="get">
+    <!--    <label for="inputstring">Local forecast by "City, St" or ZIP code</label> -->
+        <input id="inputstring" name="inputstring" type="text" size="8" value="Enter City,St or ZIP code" onclick="this.value=''">
+        <input name="btnSearch" id="btnSearch" type="submit" value="Go">
+        </form>
+      </div>
+      <div class="forecast-description">
+        <a href="https://www.weather.gov">Local Forecast</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+<!-- Header Section -->
+<div class="header">
+  <div class="header-content">
+    <a href="http://www.noaa.gov"><img class="header-noaa-icon" src="/assets/images/NOAA_noText_logo.svg" alt="National Oceanic and Atmospheric Administration logo" role="img" style="height: 68px; margin-top: 5px;"></a>
+    <a href="http://www.weather.gov"><img class="header-nws-icon" src="/assets/images/NWS_logo.svg" alt="National Weather Service logo" role="img" style="height: 68px; margin-top: 5px;"></a>
+    <a href="http://www.commerce.gov" class="header-doc"><img src="/assets/images/DOC_logo.svg" alt="United States Department of Commerce" role="img" style="height: 68px; margin-top: 5px; margin-right: 6px;"></a>
+    <div class="header-center-text"><a class="header-center-text" href="/index.php" style="height:auto;">NATIONAL HURRICANE CENTER and<br>CENTRAL PACIFIC HURRICANE CENTER</a></div>
+    <div class="header-noaa-text"><a class="header-noaa-text">National Oceanic and Atmospheric Administration</a></div>
+  </div>
+</div>
+<div class="header-shadow"><div class="header-shadow-content"></div></div>
+
+  <div class="center">
+    <div class="content">
+  <div class="usa-overlay"></div>
+<header class="usa-header nhc-header">
+  <div class="usa-nav-container">
+    <nav id="nhc-main-nav" aria-label="Primary navigation" class="usa-nav bg-white border-bottom-1px border-base-lighter">      
+      <ul class="usa-nav__primary usa-accordion margin-0 padding-0 display-flex flex-wrap">
+
+        <!-- Forecast Links -->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-forecast-menu"
+          >
+            <span>Analysis & Forecasts</span>
+          </button>
+          <ul id="nav-forecast-menu" class="usa-nav__submenu bg-white" hidden>
+            <li><a class="usa-link" href="/cyclones">Tropical Cyclone Products</a></li>
+            <li><a class="usa-link" href="/gtwo.php">Tropical Weather Outlooks</a></li>
+            <li><a class="usa-link" href="/marine">Marine Products</a></li>
+            <li><a class="usa-link" href="/rip-currents/map.html">Rip Currents Map</a></li>
+            <li><a class="usa-link" href="/aboutrss.shtml">RSS Feeds</a></li>
+            <li><a class="usa-link" href="/gis/">GIS Products</a></li>
+            <li><a class="usa-link" href="/aboutalternate.shtml">Alternate Formats</a></li>
+            <li><a class="usa-link" href="/aboutnhcprod.shtml">Tropical Cyclone Product Descriptions</a></li>
+            <li><a class="usa-link" href="/productexamples/">Tropical Cyclone Product Examples</a></li>
+            <li><a class="usa-link" href="/abouttafbprod.shtml">Marine Product Descriptions</a></li>
+          </ul>
+        </li>
+        
+        <!-- Data & Tools -->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-data-menu"
+          >
+            <span>Data & Tools</span>
+          </button>
+          <ul id="nav-data-menu" class="usa-nav__submenu bg-white" hidden>
+            <li><a class="usa-link" href="/satellite.php">Satellite Imagery</a></li>
+            <li><a class="usa-link" href="/radar.php">Radar Imagery</a></li>
+            <li><a class="usa-link" href="/recon.php">Aircraft Reconnaissance</a></li>
+            <li><a class="usa-link" href="/analysis_tools.php">Tropical Analysis Tools</a></li>
+            <li><a class="usa-link" href="/experimental/">Experimental Products</a></li>
+            <li><a class="usa-link" href="/gccalc.shtml">Lat/Lon Distance Calculator</a></li>
+            <li><a class="usa-link" href="/tracking_charts.shtml">Blank Tracking Maps</a></li>
+          </ul>
+        </li>
+
+        <!-- Outreach & Education-->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-education-menu"
+          >
+            <span>Educational Resources</span>
+          </button>
+          <ul id="nav-education-menu" class="usa-nav__submenu bg-white" hidden>
+            <li>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.weather.gov/wrn/hurricane-preparedness"
+                target="_blank"
+              >
+                Be Prepared!<br>NWS Hurricane Prep Week
+              </a>
+            </li>
+            <li><a class="usa-link" href="/outreach">Outreach Documents</a></li>
+            <li><a class="usa-link" href="/TCvideos.shtml">TC Videos</a></li>
+            <li><a class="usa-link" href="/rip-currents/">Rip Currents</a></li>
+            <li><a class="usa-link" href="/surge/">Storm Surge</a></li>
+            <li><a class="usa-link" href="/breakpoints/">Watch/Warning Breakpoints</a></li>
+            <li><a class="usa-link" href="/climo/">Climatology</a></li>
+            <li><a class="usa-link" href="/aboutnames.shtml">Tropical Cyclone Names</a></li>
+            <li><a class="usa-link" href="/aboutsshws.php">Wind Scale</a></li>
+            <li><a class="usa-link" href="/dcmi.shtml">Records and Facts</a></li>
+            <li><a class="usa-link" href="/outreach/history">Historical Hurricane Summaries</a></li>
+            <li><a class="usa-link" href="/modelsummary.shtml">Forecast Models</a></li>
+            <li><a class="usa-link" href="/aboutpubs.shtml">NHC Publications</a></li>
+            <li><a class="usa-link" href="/aboutgloss.shtml">NHC Glossary</a></li>
+            <li><a class="usa-link" href="/acronyms.shtml">Acronyms</a></li>
+            <li><a class="usa-link" href="/faq.shtml">Frequent Questions</a></li>
+          </ul>
+        </li>
+
+        <!-- Archives -->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-archive-menu"
+          >
+            <span>Archives</span>
+          </button>
+          <ul id="nav-archive-menu" class="usa-nav__submenu bg-white" hidden>
+            <li><a class="usa-link" href="/archive/2026/">Tropical Cyclone Advisories</a></li>
+            <li><a class="usa-link" href="/archive/xgtwo/gtwo_archive.php">Tropical Weather Outlooks</a></li>
+            <li><a class="usa-link" href="/data/tcr/index.php">Tropical Cyclone Reports and Season Summaries</a></li>
+            <li><a class="usa-link" href="/verification/">Tropical Cyclone Forecast Verification</a></li> 
+            <li><a class="usa-link" href="/newsarchive.shtml">NHC News Archive</a></li>
+            <li><a class="usa-link" href="/data/">Other Archives: HURDAT, Track Maps, Marine Products, and more</a></li>
+          </ul>
+        </li>
+
+        <!-- About NHC/CPHC -->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-about-menu"
+          >
+            <span>About</span>
+          </button>
+          <ul id="nav-about-menu" class="usa-nav__submenu bg-white" hidden>
+            <li><a class="usa-link" href="/aboutintro.shtml">National Hurricane Center</a></li>
+            <li><a class="usa-link" href="/aboutcphc.php">Central Pacific Hurricane Center</a></li>
+            <li><a class="usa-link" href="/aboutlibrary.php">Library</a></li>
+            <li><a class="usa-link" href="/contact.shtml">Contact Us</a></li>
+          </ul>
+        </li>
+
+        <!-- Search -->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-search-menu"
+          >
+            <span>Search</span>
+          </button>
+          <ul id="nav-search-menu" class="usa-nav__submenu bg-white" hidden>
+            <li>
+              <form id="search-form" method="get" action="https://search.usa.gov/search" class="usa-search usa-search--small padding-1" role="search">
+                <fieldset class="usa-fieldset">
+                  <legend class="usa-legend usa-legend">Search for</legend>
+                  <input type="hidden" name="v:project" value="firstgov">
+                  <input type="hidden" name="affiliate" value="nws.noaa.gov">
+                  <label class="usa-sr-only" for="search-field-en-small">Search</label>
+                  <input
+                    class="usa-input width-auto"
+                    id="search-field-en-small"
+                    type="search"
+                    name="query"
+                  />
+                  <button class="usa-button" type="submit">
+                    <img
+                      src="/assets/img/usa-icons-bg/search--white.svg"
+                      class="usa-search__submit-icon"
+                      alt="Search"
+                    />
+                  </button>
+                </fieldset>
+              </form>
+            </li>
+          </ul>
+        </li>
+      </ul>
+  
+    </nav>
+  </div>
+</header>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Find the sub-menu that contains the search form
+  const searchMenuContainer = document.querySelector('#nav-search-menu');
+
+  if (searchMenuContainer) {
+    // Prevent the 'click' event from bubbling up to the document.
+    // This stops the USWDS script from closing the menu when you
+    // interact with the form inside it.
+    searchMenuContainer.addEventListener('click', function(event) {
+      event.stopPropagation();
+    });
+  }
+});
+</script>
+
+  <!-- BEGIN Google Analytics code -->
+<!-- We participate in the US government's analytics program. See the data at analytics.usa.gov. -->
+<script src="//dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DOC&amp;subagency=NOAA" id="_fed_an_ua_tag"></script>
+<!-- END Google Analytics code -->
+
+  <a name="contents" id="contents"></a><br>
+  
+  <h2 align="center" style="width: 100%;">Hurricane IRMA</h2>
+  <hr width="100%" align="left">
+  
+  
+
+
+
+<div class='textbackground'><div class='textproduct'><pre>
+ZCZC MIAPWSAT1 ALL                                                  
+TTAA00 KNHC DDHHMM                                                  
+                                                                    
+HURRICANE IRMA WIND SPEED PROBABILITIES NUMBER  31                  
+NWS NATIONAL HURRICANE CENTER MIAMI FL       AL112017               
+2100 UTC WED SEP 06 2017                                            
+                                                                    
+AT 2100Z THE CENTER OF HURRICANE IRMA WAS LOCATED NEAR LATITUDE 18.8
+NORTH...LONGITUDE 65.4 WEST WITH MAXIMUM SUSTAINED WINDS NEAR 160   
+KTS...185 MPH...295 KM/H.                                           
+                                                                    
+Z INDICATES COORDINATED UNIVERSAL TIME (GREENWICH)                  
+   ATLANTIC STANDARD TIME (AST)...SUBTRACT 4 HOURS FROM Z TIME      
+   EASTERN  DAYLIGHT TIME (EDT)...SUBTRACT 4 HOURS FROM Z TIME      
+   CENTRAL  DAYLIGHT TIME (CDT)...SUBTRACT 5 HOURS FROM Z TIME      
+                                                                    
+WIND SPEED PROBABILITY TABLE FOR SPECIFIC LOCATIONS                 
+                                                                    
+CHANCES OF SUSTAINED (1-MINUTE AVERAGE) WIND SPEEDS OF AT LEAST     
+   ...34 KT (39 MPH... 63 KM/H)...                                  
+   ...50 KT (58 MPH... 93 KM/H)...                                  
+   ...64 KT (74 MPH...119 KM/H)...                                  
+FOR LOCATIONS AND TIME PERIODS DURING THE NEXT 5 DAYS               
+                                                                    
+PROBABILITIES FOR LOCATIONS ARE GIVEN AS OP(CP) WHERE               
+    OP  IS THE PROBABILITY OF THE EVENT BEGINNING DURING            
+        AN INDIVIDUAL TIME PERIOD (ONSET PROBABILITY)               
+   (CP) IS THE PROBABILITY OF THE EVENT OCCURRING BETWEEN           
+        18Z WED AND THE FORECAST HOUR (CUMULATIVE PROBABILITY)      
+                                                                    
+PROBABILITIES ARE GIVEN IN PERCENT                                  
+X INDICATES PROBABILITIES LESS THAN 1 PERCENT                       
+PROBABILITIES FOR 34 KT AND 50 KT ARE SHOWN AT A GIVEN LOCATION WHEN
+THE 5-DAY CUMULATIVE PROBABILITY IS AT LEAST 3 PERCENT.             
+PROBABILITIES FOR 34...50...64 KT SHOWN WHEN THE 5-DAY              
+64-KT CUMULATIVE PROBABILITY IS AT LEAST 1 PERCENT.                 
+                                                                    
+                                                                    
+  - - - - WIND SPEED PROBABILITIES FOR SELECTED LOCATIONS - - - -   
+                                                                    
+               FROM    FROM    FROM    FROM    FROM    FROM    FROM 
+  TIME       18Z WED 06Z THU 18Z THU 06Z FRI 18Z FRI 18Z SAT 18Z SUN
+PERIODS         TO      TO      TO      TO      TO      TO      TO  
+             06Z THU 18Z THU 06Z FRI 18Z FRI 18Z SAT 18Z SUN 18Z MON
+                                                                    
+FORECAST HOUR    (12)   (24)    (36)    (48)    (72)    (96)   (120)
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+LOCATION       KT                                                   
+                                                                    
+RICHMOND VA    34  X   X( X)   X( X)   X( X)   X( X)   X( X)   3( 3)
+ 
+DANVILLE VA    34  X   X( X)   X( X)   X( X)   X( X)   X( X)   6( 6)
+ 
+NORFOLK NAS    34  X   X( X)   X( X)   X( X)   X( X)   X( X)   4( 4)
+ 
+NORFOLK VA     34  X   X( X)   X( X)   X( X)   X( X)   X( X)   4( 4)
+ 
+OCEANA NAS VA  34  X   X( X)   X( X)   X( X)   X( X)   X( X)   4( 4)
+ 
+ELIZABETH CTY  34  X   X( X)   X( X)   X( X)   X( X)   X( X)   6( 6)
+ 
+GREENSBORO NC  34  X   X( X)   X( X)   X( X)   X( X)   X( X)   8( 8)
+ 
+RALEIGH NC     34  X   X( X)   X( X)   X( X)   X( X)   X( X)   9( 9)
+ 
+ROCKY MT NC    34  X   X( X)   X( X)   X( X)   X( X)   X( X)   9( 9)
+ 
+CAPE HATTERAS  34  X   X( X)   X( X)   X( X)   X( X)   X( X)   8( 8)
+ 
+FAYETTEVILLE   34  X   X( X)   X( X)   X( X)   X( X)   X( X)  17(17)
+FAYETTEVILLE   50  X   X( X)   X( X)   X( X)   X( X)   X( X)   4( 4)
+FAYETTEVILLE   64  X   X( X)   X( X)   X( X)   X( X)   X( X)   1( 1)
+ 
+CHARLOTTE NC   34  X   X( X)   X( X)   X( X)   X( X)   X( X)  12(12)
+ 
+CHERRY PT NC   34  X   X( X)   X( X)   X( X)   X( X)   X( X)  12(12)
+CHERRY PT NC   50  X   X( X)   X( X)   X( X)   X( X)   X( X)   3( 3)
+CHERRY PT NC   64  X   X( X)   X( X)   X( X)   X( X)   X( X)   2( 2)
+ 
+NEW RIVER NC   34  X   X( X)   X( X)   X( X)   X( X)   X( X)  12(12)
+NEW RIVER NC   50  X   X( X)   X( X)   X( X)   X( X)   X( X)   3( 3)
+NEW RIVER NC   64  X   X( X)   X( X)   X( X)   X( X)   X( X)   1( 1)
+ 
+MOREHEAD CITY  34  X   X( X)   X( X)   X( X)   X( X)   X( X)  13(13)
+MOREHEAD CITY  50  X   X( X)   X( X)   X( X)   X( X)   X( X)   3( 3)
+MOREHEAD CITY  64  X   X( X)   X( X)   X( X)   X( X)   X( X)   2( 2)
+ 
+SURF CITY NC   34  X   X( X)   X( X)   X( X)   X( X)   X( X)  18(18)
+SURF CITY NC   50  X   X( X)   X( X)   X( X)   X( X)   X( X)   5( 5)
+SURF CITY NC   64  X   X( X)   X( X)   X( X)   X( X)   X( X)   2( 2)
+ 
+WILMINGTON NC  34  X   X( X)   X( X)   X( X)   X( X)   X( X)  21(21)
+WILMINGTON NC  50  X   X( X)   X( X)   X( X)   X( X)   X( X)   6( 6)
+WILMINGTON NC  64  X   X( X)   X( X)   X( X)   X( X)   X( X)   3( 3)
+ 
+BALD HEAD ISL  34  X   X( X)   X( X)   X( X)   X( X)   1( 1)  23(24)
+BALD HEAD ISL  50  X   X( X)   X( X)   X( X)   X( X)   X( X)   8( 8)
+BALD HEAD ISL  64  X   X( X)   X( X)   X( X)   X( X)   X( X)   3( 3)
+ 
+FLORENCE SC    34  X   X( X)   X( X)   X( X)   X( X)   1( 1)  23(24)
+FLORENCE SC    50  X   X( X)   X( X)   X( X)   X( X)   X( X)   7( 7)
+FLORENCE SC    64  X   X( X)   X( X)   X( X)   X( X)   X( X)   2( 2)
+ 
+COLUMBIA SC    34  X   X( X)   X( X)   X( X)   X( X)   1( 1)  21(22)
+COLUMBIA SC    50  X   X( X)   X( X)   X( X)   X( X)   X( X)   5( 5)
+COLUMBIA SC    64  X   X( X)   X( X)   X( X)   X( X)   X( X)   1( 1)
+ 
+LITTLE RIVER   34  X   X( X)   X( X)   X( X)   X( X)   1( 1)  25(26)
+LITTLE RIVER   50  X   X( X)   X( X)   X( X)   X( X)   X( X)   8( 8)
+LITTLE RIVER   64  X   X( X)   X( X)   X( X)   X( X)   X( X)   4( 4)
+ 
+MYRTLE BEACH   34  X   X( X)   X( X)   X( X)   X( X)   1( 1)  27(28)
+MYRTLE BEACH   50  X   X( X)   X( X)   X( X)   X( X)   X( X)  11(11)
+MYRTLE BEACH   64  X   X( X)   X( X)   X( X)   X( X)   X( X)   4( 4)
+ 
+GEORGETOWN SC  34  X   X( X)   X( X)   X( X)   X( X)   1( 1)  30(31)
+GEORGETOWN SC  50  X   X( X)   X( X)   X( X)   X( X)   X( X)  13(13)
+GEORGETOWN SC  64  X   X( X)   X( X)   X( X)   X( X)   X( X)   5( 5)
+ 
+CHARLESTON SC  34  X   X( X)   X( X)   X( X)   X( X)   2( 2)  35(37)
+CHARLESTON SC  50  X   X( X)   X( X)   X( X)   X( X)   X( X)  17(17)
+CHARLESTON SC  64  X   X( X)   X( X)   X( X)   X( X)   X( X)   7( 7)
+ 
+BEAUFORT MCAS  34  X   X( X)   X( X)   X( X)   X( X)   3( 3)  37(40)
+BEAUFORT MCAS  50  X   X( X)   X( X)   X( X)   X( X)   X( X)  18(18)
+BEAUFORT MCAS  64  X   X( X)   X( X)   X( X)   X( X)   X( X)   9( 9)
+ 
+ATLANTA GA     34  X   X( X)   X( X)   X( X)   X( X)   X( X)   6( 6)
+ 
+AUGUSTA GA     34  X   X( X)   X( X)   X( X)   X( X)   1( 1)  22(23)
+AUGUSTA GA     50  X   X( X)   X( X)   X( X)   X( X)   X( X)   4( 4)
+ 
+SAVANNAH GA    34  X   X( X)   X( X)   X( X)   X( X)   4( 4)  37(41)
+SAVANNAH GA    50  X   X( X)   X( X)   X( X)   X( X)   1( 1)  18(19)
+SAVANNAH GA    64  X   X( X)   X( X)   X( X)   X( X)   X( X)   7( 7)
+ 
+KINGS BAY GA   34  X   X( X)   X( X)   X( X)   X( X)  10(10)  42(52)
+KINGS BAY GA   50  X   X( X)   X( X)   X( X)   X( X)   3( 3)  19(22)
+KINGS BAY GA   64  X   X( X)   X( X)   X( X)   X( X)   1( 1)  10(11)
+ 
+WAYCROSS GA    34  X   X( X)   X( X)   X( X)   X( X)   5( 5)  32(37)
+WAYCROSS GA    50  X   X( X)   X( X)   X( X)   X( X)   1( 1)  10(11)
+WAYCROSS GA    64  X   X( X)   X( X)   X( X)   X( X)   X( X)   3( 3)
+ 
+MAYPORT NS FL  34  X   X( X)   X( X)   X( X)   X( X)  13(13)  43(56)
+MAYPORT NS FL  50  X   X( X)   X( X)   X( X)   X( X)   3( 3)  23(26)
+MAYPORT NS FL  64  X   X( X)   X( X)   X( X)   X( X)   2( 2)  11(13)
+ 
+JACKSONVILLE   34  X   X( X)   X( X)   X( X)   X( X)  12(12)  40(52)
+JACKSONVILLE   50  X   X( X)   X( X)   X( X)   X( X)   3( 3)  19(22)
+JACKSONVILLE   64  X   X( X)   X( X)   X( X)   X( X)   1( 1)   9(10)
+ 
+GAINESVILLE FL 34  X   X( X)   X( X)   X( X)   X( X)  16(16)  34(50)
+GAINESVILLE FL 50  X   X( X)   X( X)   X( X)   X( X)   4( 4)  14(18)
+GAINESVILLE FL 64  X   X( X)   X( X)   X( X)   X( X)   1( 1)   5( 6)
+ 
+DAYTONA BEACH  34  X   X( X)   X( X)   X( X)   1( 1)  29(30)  38(68)
+DAYTONA BEACH  50  X   X( X)   X( X)   X( X)   X( X)  11(11)  27(38)
+DAYTONA BEACH  64  X   X( X)   X( X)   X( X)   X( X)   6( 6)  17(23)
+ 
+THE VILLAGES   34  X   X( X)   X( X)   X( X)   1( 1)  27(28)  31(59)
+THE VILLAGES   50  X   X( X)   X( X)   X( X)   X( X)   8( 8)  20(28)
+THE VILLAGES   64  X   X( X)   X( X)   X( X)   X( X)   3( 3)   8(11)
+ 
+ORLANDO FL     34  X   X( X)   X( X)   X( X)   2( 2)  38(40)  30(70)
+ORLANDO FL     50  X   X( X)   X( X)   X( X)   X( X)  17(17)  24(41)
+ORLANDO FL     64  X   X( X)   X( X)   X( X)   X( X)   7( 7)  15(22)
+ 
+COCOA BEACH FL 34  X   X( X)   X( X)   X( X)   4( 4)  43(47)  30(77)
+COCOA BEACH FL 50  X   X( X)   X( X)   X( X)   X( X)  22(22)  28(50)
+COCOA BEACH FL 64  X   X( X)   X( X)   X( X)   X( X)  12(12)  20(32)
+ 
+PATRICK AFB    34  X   X( X)   X( X)   X( X)   4( 4)  43(47)  30(77)
+PATRICK AFB    50  X   X( X)   X( X)   X( X)   X( X)  22(22)  28(50)
+PATRICK AFB    64  X   X( X)   X( X)   X( X)   X( X)  12(12)  20(32)
+ 
+FT PIERCE FL   34  X   X( X)   X( X)   X( X)   8( 8)  52(60)  21(81)
+FT PIERCE FL   50  X   X( X)   X( X)   X( X)   1( 1)  29(30)  23(53)
+FT PIERCE FL   64  X   X( X)   X( X)   X( X)   X( X)  16(16)  19(35)
+ 
+W PALM BEACH   34  X   X( X)   X( X)   X( X)  18(18)  53(71)  14(85)
+W PALM BEACH   50  X   X( X)   X( X)   X( X)   3( 3)  39(42)  17(59)
+W PALM BEACH   64  X   X( X)   X( X)   X( X)   1( 1)  24(25)  13(38)
+ 
+FT LAUDERDALE  34  X   X( X)   X( X)   1( 1)  27(28)  50(78)   9(87)
+FT LAUDERDALE  50  X   X( X)   X( X)   X( X)   6( 6)  42(48)  12(60)
+FT LAUDERDALE  64  X   X( X)   X( X)   X( X)   2( 2)  30(32)   9(41)
+ 
+MIAMI FL       34  X   X( X)   X( X)   1( 1)  31(32)  48(80)   8(88)
+MIAMI FL       50  X   X( X)   X( X)   X( X)   8( 8)  44(52)  11(63)
+MIAMI FL       64  X   X( X)   X( X)   X( X)   3( 3)  29(32)   8(40)
+ 
+HOMESTEAD ARB  34  X   X( X)   X( X)   1( 1)  36(37)  45(82)   6(88)
+HOMESTEAD ARB  50  X   X( X)   X( X)   X( X)  10(10)  44(54)   8(62)
+HOMESTEAD ARB  64  X   X( X)   X( X)   X( X)   3( 3)  31(34)   7(41)
+ 
+MARATHON FL    34  X   X( X)   X( X)   1( 1)  36(37)  40(77)   3(80)
+MARATHON FL    50  X   X( X)   X( X)   X( X)  10(10)  35(45)   4(49)
+MARATHON FL    64  X   X( X)   X( X)   X( X)   3( 3)  25(28)   3(31)
+ 
+KEY WEST FL    34  X   X( X)   X( X)   X( X)  24(24)  36(60)   3(63)
+KEY WEST FL    50  X   X( X)   X( X)   X( X)   5( 5)  24(29)   3(32)
+KEY WEST FL    64  X   X( X)   X( X)   X( X)   2( 2)  14(16)   2(18)
+ 
+NAPLES FL      34  X   X( X)   X( X)   X( X)  13(13)  44(57)  10(67)
+NAPLES FL      50  X   X( X)   X( X)   X( X)   1( 1)  27(28)   7(35)
+NAPLES FL      64  X   X( X)   X( X)   X( X)   X( X)  14(14)   8(22)
+ 
+FT MYERS FL    34  X   X( X)   X( X)   X( X)   8( 8)  45(53)  12(65)
+FT MYERS FL    50  X   X( X)   X( X)   X( X)   1( 1)  22(23)  11(34)
+FT MYERS FL    64  X   X( X)   X( X)   X( X)   X( X)  13(13)   7(20)
+ 
+VENICE FL      34  X   X( X)   X( X)   X( X)   3( 3)  35(38)  14(52)
+VENICE FL      50  X   X( X)   X( X)   X( X)   X( X)  14(14)  10(24)
+VENICE FL      64  X   X( X)   X( X)   X( X)   X( X)   7( 7)   7(14)
+ 
+TAMPA FL       34  X   X( X)   X( X)   X( X)   2( 2)  29(31)  19(50)
+TAMPA FL       50  X   X( X)   X( X)   X( X)   X( X)   9( 9)  13(22)
+TAMPA FL       64  X   X( X)   X( X)   X( X)   X( X)   4( 4)   8(12)
+ 
+CEDAR KEY FL   34  X   X( X)   X( X)   X( X)   X( X)  15(15)  23(38)
+CEDAR KEY FL   50  X   X( X)   X( X)   X( X)   X( X)   3( 3)  11(14)
+CEDAR KEY FL   64  X   X( X)   X( X)   X( X)   X( X)   1( 1)   6( 7)
+ 
+TALLAHASSEE FL 34  X   X( X)   X( X)   X( X)   X( X)   3( 3)  14(17)
+TALLAHASSEE FL 50  X   X( X)   X( X)   X( X)   X( X)   1( 1)   5( 6)
+TALLAHASSEE FL 64  X   X( X)   X( X)   X( X)   X( X)   X( X)   2( 2)
+ 
+ST MARKS FL    34  X   X( X)   X( X)   X( X)   X( X)   4( 4)  14(18)
+ST MARKS FL    50  X   X( X)   X( X)   X( X)   X( X)   1( 1)   6( 7)
+ST MARKS FL    64  X   X( X)   X( X)   X( X)   X( X)   X( X)   3( 3)
+ 
+APALACHICOLA   34  X   X( X)   X( X)   X( X)   X( X)   3( 3)  11(14)
+APALACHICOLA   50  X   X( X)   X( X)   X( X)   X( X)   X( X)   5( 5)
+APALACHICOLA   64  X   X( X)   X( X)   X( X)   X( X)   X( X)   3( 3)
+ 
+GFMX 290N 850W 34  X   X( X)   X( X)   X( X)   X( X)   4( 4)  11(15)
+GFMX 290N 850W 50  X   X( X)   X( X)   X( X)   X( X)   1( 1)   5( 6)
+GFMX 290N 850W 64  X   X( X)   X( X)   X( X)   X( X)   X( X)   3( 3)
+ 
+PANAMA CITY FL 34  X   X( X)   X( X)   X( X)   X( X)   1( 1)  10(11)
+PANAMA CITY FL 50  X   X( X)   X( X)   X( X)   X( X)   X( X)   3( 3)
+PANAMA CITY FL 64  X   X( X)   X( X)   X( X)   X( X)   X( X)   1( 1)
+ 
+COLUMBUS GA    34  X   X( X)   X( X)   X( X)   X( X)   X( X)   8( 8)
+ 
+MONTGOMERY AL  34  X   X( X)   X( X)   X( X)   X( X)   X( X)   5( 5)
+ 
+WHITING FLD FL 34  X   X( X)   X( X)   X( X)   X( X)   X( X)   5( 5)
+ 
+PENSACOLA FL   34  X   X( X)   X( X)   X( X)   X( X)   X( X)   5( 5)
+ 
+GFMX 290N 870W 34  X   X( X)   X( X)   X( X)   X( X)   1( 1)   4( 5)
+ 
+GRAND BAHAMA   34  X   X( X)   X( X)   2( 2)  24(26)  43(69)  11(80)
+GRAND BAHAMA   50  X   X( X)   X( X)   X( X)   5( 5)  31(36)  13(49)
+GRAND BAHAMA   64  X   X( X)   X( X)   X( X)   2( 2)  20(22)  10(32)
+ 
+NEW PROVIDENCE 34  X   X( X)   1( 1)  14(15)  46(61)  14(75)   2(77)
+NEW PROVIDENCE 50  X   X( X)   X( X)   1( 1)  23(24)  12(36)   3(39)
+NEW PROVIDENCE 64  X   X( X)   X( X)   X( X)  12(12)   6(18)   2(20)
+ 
+ANDROS         34  X   X( X)   2( 2)  30(32)  52(84)   3(87)   1(88)
+ANDROS         50  X   X( X)   X( X)   6( 6)  49(55)   6(61)   1(62)
+ANDROS         64  X   X( X)   X( X)   1( 1)  29(30)   6(36)   X(36)
+ 
+GREAT EXUMA    34  X   X( X)  13(13)  67(80)  12(92)   1(93)   X(93)
+GREAT EXUMA    50  X   X( X)   1( 1)  41(42)  22(64)   X(64)   X(64)
+GREAT EXUMA    64  X   X( X)   X( X)  17(17)  18(35)   X(35)   X(35)
+ 
+SAN SALVADOR   34  X   1( 1)  21(22)  39(61)   8(69)   1(70)   X(70)
+SAN SALVADOR   50  X   X( X)   2( 2)  14(16)   5(21)   X(21)   X(21)
+SAN SALVADOR   64  X   X( X)   X( X)   6( 6)   1( 7)   X( 7)   X( 7)
+ 
+MAYAGUANA      34  X  11(11)  84(95)   3(98)   X(98)   X(98)   X(98)
+MAYAGUANA      50  X   1( 1)  65(66)  10(76)   1(77)   X(77)   X(77)
+MAYAGUANA      64  X   X( X)  31(31)  11(42)   X(42)   X(42)   X(42)
+ 
+GRAND TURK     34  2  90(92)   8(99)   X(99)   X(99)   X(99)   X(99)
+GRAND TURK     50  X  49(49)  44(93)   X(93)   X(93)   X(93)   X(93)
+GRAND TURK     64  X  15(15)  52(67)   X(67)   X(67)   X(67)   X(67)
+ 
+CP SAN ANTONIO 34  X   X( X)   X( X)   X( X)   1( 1)   2( 3)   X( 3)
+ 
+HAVANA         34  X   X( X)   X( X)   X( X)  16(16)  16(32)   1(33)
+HAVANA         50  X   X( X)   X( X)   X( X)   2( 2)   9(11)   X(11)
+HAVANA         64  X   X( X)   X( X)   X( X)   1( 1)   4( 5)   X( 5)
+ 
+ISLE OF PINES  34  X   X( X)   X( X)   X( X)   9( 9)   6(15)   1(16)
+ISLE OF PINES  50  X   X( X)   X( X)   X( X)   1( 1)   2( 3)   X( 3)
+ISLE OF PINES  64  X   X( X)   X( X)   X( X)   X( X)   1( 1)   X( 1)
+ 
+CIENFUEGOS     34  X   X( X)   X( X)   3( 3)  42(45)  14(59)   1(60)
+CIENFUEGOS     50  X   X( X)   X( X)   X( X)  15(15)  11(26)   X(26)
+CIENFUEGOS     64  X   X( X)   X( X)   X( X)   5( 5)   7(12)   X(12)
+ 
+CAMAGUEY       34  X   X( X)   3( 3)  25(28)  40(68)   4(72)   X(72)
+CAMAGUEY       50  X   X( X)   X( X)   5( 5)  33(38)   3(41)   X(41)
+CAMAGUEY       64  X   X( X)   X( X)   1( 1)  17(18)   3(21)   X(21)
+ 
+GUANTANAMO BAY 34  X   2( 2)  13(15)  24(39)   4(43)   1(44)   X(44)
+GUANTANAMO BAY 50  X   X( X)   3( 3)   7(10)   1(11)   1(12)   X(12)
+GUANTANAMO BAY 64  X   X( X)   X( X)   2( 2)   1( 3)   X( 3)   X( 3)
+ 
+GRAND CAYMAN   34  X   X( X)   X( X)   X( X)   5( 5)   1( 6)   X( 6)
+ 
+MONTEGO BAY    34  X   X( X)   1( 1)   3( 4)   5( 9)   1(10)   X(10)
+ 
+KINGSTON       34  X   X( X)   2( 2)   2( 4)   3( 7)   X( 7)   X( 7)
+ 
+LES CAYES      34  X   2( 2)   4( 6)   2( 8)   1( 9)   X( 9)   X( 9)
+ 
+PORT-AU-PRINCE 34  1   4( 5)   5(10)   2(12)   1(13)   X(13)   X(13)
+ 
+CAPE BEATA     34  2   2( 4)   3( 7)   X( 7)   X( 7)   X( 7)   X( 7)
+ 
+PUERTO PLATA   34  3  82(85)   4(89)   X(89)   X(89)   X(89)   X(89)
+PUERTO PLATA   50  X  45(45)   7(52)   X(52)   X(52)   X(52)   X(52)
+PUERTO PLATA   64  X  17(17)   3(20)   X(20)   X(20)   X(20)   X(20)
+ 
+SANTO DOMINGO  34  4  21(25)   2(27)   X(27)   X(27)   X(27)   X(27)
+SANTO DOMINGO  50  1   3( 4)   X( 4)   X( 4)   X( 4)   X( 4)   X( 4)
+ 
+PONCE PR       34 78   X(78)   X(78)   X(78)   X(78)   X(78)   X(78)
+PONCE PR       50  6   X( 6)   X( 6)   X( 6)   X( 6)   X( 6)   X( 6)
+ 
+AGUADILLA PR   34 89   1(90)   X(90)   X(90)   X(90)   X(90)   X(90)
+AGUADILLA PR   50 31   X(31)   X(31)   X(31)   X(31)   X(31)   X(31)
+AGUADILLA PR   64  5   X( 5)   X( 5)   X( 5)   X( 5)   X( 5)   X( 5)
+ 
+SAN JUAN PR    34 99   X(99)   X(99)   X(99)   X(99)   X(99)   X(99)
+SAN JUAN PR    50 92   X(92)   X(92)   X(92)   X(92)   X(92)   X(92)
+SAN JUAN PR    64 25   X(25)   X(25)   X(25)   X(25)   X(25)   X(25)
+ 
+VIEQUES PR     34 99   X(99)   X(99)   X(99)   X(99)   X(99)   X(99)
+VIEQUES PR     50 98   X(98)   X(98)   X(98)   X(98)   X(98)   X(98)
+VIEQUES PR     64  7   X( 7)   X( 7)   X( 7)   X( 7)   X( 7)   X( 7)
+ 
+SAINT THOMAS   34 99   X(99)   X(99)   X(99)   X(99)   X(99)   X(99)
+SAINT THOMAS   50 99   X(99)   X(99)   X(99)   X(99)   X(99)   X(99)
+SAINT THOMAS   64 99   X(99)   X(99)   X(99)   X(99)   X(99)   X(99)
+ 
+SAINT CROIX    34 99   X(99)   X(99)   X(99)   X(99)   X(99)   X(99)
+SAINT CROIX    50 99   X(99)   X(99)   X(99)   X(99)   X(99)   X(99)
+ 
+SAINT MAARTEN  34 99   X(99)   X(99)   X(99)   X(99)   X(99)   X(99)
+ 
+$$                                                                  
+FORECASTER BROWN                                                    
+NNNN                                                                
+</pre></div></div>
+
+
+          <br><br>
+        <div class="footer">
+          <div class="footer-content">
+            <div class='footer-header'>
+               Quick Links and Additional Resources<br>
+            </div>
+            <div class='footer-column'>
+              <a class='footer-column-head' href='/cyclones/'>Tropical Cyclone Forecasts</a><br>
+              <a class="usa-link" href='/cyclones'>Tropical Cyclone Advisories</a><br>
+              <a class="usa-link" href='/gtwo.php'>Tropical Weather Outlook</a><br>
+              <a class="usa-link" href='/audio'>Audio/Podcasts</a><br>
+              <a class="usa-link" href='/aboutnhcprod.shtml'>About Advisories</a><br>
+              <br>
+              <a class='footer-column-head' href='/marine'>Marine Forecasts</a><br>
+              <a class="usa-link" href='/marine/offshores.php'>Offshore Waters Forecasts</a><br>
+              <a class="usa-link" href='/marine/grids.php'>Gridded Forecasts</a><br>
+              <a class="usa-link" href='/marine/graphicast.php'>Graphicast</a><br>
+              <a class="usa-link" href='/abouttafbprod.shtml'>About Marine</a><br>
+            </div>
+            <div class='footer-column'>
+              <a class='footer-column-head' href='/socialmedia'>Social Media</a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://www.facebook.com/NWSNHC"
+              >
+                <img src="/css/images/f_logo.png" alt="Follow the National Hurricane Center on Facebook" width="15" height="15"> &nbsp; NHC on Facebook
+              </a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/x.php"
+              >
+                <img src="/css/images/x-logo.png" alt="Follow the National Hurricane Center on X" height="13" width="15"> &nbsp; NHC on X
+              </a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://www.youtube.com/user/NWSNHC"
+              >
+                <img src="/css/images/youtube_logo.png" alt="Subscribe the National Hurricane Center on YouTube" height="12" width="15"> &nbsp; NHC on YouTube
+              </a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://noaanhc.wordpress.com/"
+              >
+                <img src="/css/images/w_logo.png" alt="Read the National Hurricane Center Inside the Eye blog on WordPress" height="15" width="15"> &nbsp; NHC Blog:<br>&nbsp; &nbsp; &nbsp; "Inside the Eye"
+              </a><br>
+              <br>
+              <a class='footer-column-head' href="/prepare">Hurricane Preparedness</a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="https://www.weather.gov/safety/hurricane-plan"
+              >
+                Preparedness Guide
+              </a><br>
+              <a class="usa-link" href="/prepare/hazards.php">Hurricane Hazards</a><br>
+              <a
+                class="usa-link usa-link--external" 
+                rel="noreferrer"
+                href="https://www.weather.gov/safety/hurricane-ww"
+              >
+                Watches and Warnings
+              </a><br>
+              <a class="usa-link" href="/prepare/marine.php">Marine Safety</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.ready.gov/hurricanes"
+              >
+                Ready.gov Hurricanes
+              </a><br>
+              <a class="usa-link" href="https://www.weather.gov/wrn/force">Weather-Ready Nation</a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.fema.gov/emergency-management-agencies"
+              >
+                Emergency Management Offices
+              </a><br>
+            </div>
+            <div class='footer-column'>
+              <a class='footer-column-head' href='/aboutresearch.shtml'>Research and Development</a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.aoml.noaa.gov/hrd/"
+              >
+                NOAA Hurricane Research Division
+              </a><br>
+              <a class="usa-link" href="/hot/">Hurricane and Ocean Testbed</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://www.hfip.org"
+              >
+                Hurricane Forecast Improvement Program
+              </a><br>
+              <br>
+              <a class='footer-column-head' href='/aboutintro.shtml'>Other Resources</a><br>
+              <a class="usa-link" href="/qa/">Q & A with NHC</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.aoml.noaa.gov/general/lib/lib1/nhclib/"
+              >
+                NHC/AOML Library Branch
+              </a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.aoml.noaa.gov/hrd/tcfaq/tcfaqHED.html"
+              >
+                NOAA: Hurricane FAQs
+              </a><br>
+              <a class="usa-link" href="/nhop">National Hurricane Operations Plan</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://www.wx4nhc.org"
+              >
+                WX4NHC Amateur Radio
+              </a><br>
+            </div>
+            <div class='footer-column'>
+              <a class='footer-column-head' href="http://www.ncep.noaa.gov">NWS Forecast Offices</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.wpc.ncep.noaa.gov"
+              >
+                Weather Prediction Center
+              </a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.spc.noaa.gov"
+              >
+                Storm Prediction Center
+              </a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="https://ocean.weather.gov"
+              >
+                Ocean Prediction Center
+              </a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.weather.gov"
+              >
+                Local Forecast Offices
+              </a><br>
+              <br>
+              <a class='footer-column-head' href="/aboutrsmc.shtml">Worldwide Tropical Cyclone Centers</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=https://www.canada.ca/hurricanes"
+              >
+                Canadian Hurricane Centre
+              </a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=https://www.metoc.navy.mil/jtwc/jtwc.html"
+              >
+                Joint Typhoon Warning Center
+              </a><br>
+              <a class="usa-link" href="/aboutrsmc.shtml">Other Tropical Cyclone Centers</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://severe.worldweather.org"
+              >
+                WMO Severe Weather Info Centre
+              </a>
+            </div>
+          </div>
+        </div>
+        
+
+  <!-- legal footer area -->
+<div class="footer-legal">
+  <div class="footer-legal-content">
+    <div class="footer-legal-gov">
+      <a href="http://www.usa.gov"><img src="/css/images/usa_gov.png" alt="usa.gov" width="110" height="30"></a>
+    </div> 
+    <div class="footer-legal-column" style="width:200px;">
+      <p> 
+          <a 
+            class="usa-link usa-link--external"
+            rel="noreferrer"
+            href="http://www.commerce.gov"
+          >
+            US Dept of Commerce
+          </a><br>
+          <a 
+            class="usa-link usa-link--external"
+            rel="noreferrer"
+            href="http://www.noaa.gov"
+          >
+            National Oceanic and Atmospheric Administration
+          </a><br>
+          National Hurricane Center<br>
+          11691 SW 17th Street<br>
+          Miami, FL, 33165<br>
+          <a href='mailto:nhcwebmaster@noaa.gov'>nhcwebmaster@noaa.gov</a>
+      </p>
+    </div>
+    <div class="footer-legal-column2">
+      <p>
+        <a href="http://www.weather.gov/disclaimer">Disclaimer</a><br>
+        <a href="http://www.cio.noaa.gov/Policy_Programs/info_quality.html">Information Quality</a><br>
+        <a href="http://www.weather.gov/help">Help</a><br>
+        <a href="http://www.weather.gov/glossary">Glossary</a>
+      </p>
+    </div>
+
+    <div class="footer-legal-column3">
+      <p>
+        <a href="http://www.weather.gov/privacy">Privacy Policy</a><br>
+        <a href="https://www.noaa.gov/information-technology/foia">Freedom of Information Act (FOIA)</a><br>
+        <a href="http://www.weather.gov/about">About Us</a><br>
+        <a href="http://www.weather.gov/careers">Career Opportunities</a>
+      </p>
+    </div>
+  </div>
+</div><!-- end of <div class="footer-legal"> -->
+
+      </div><!-- End of content div -->
+    </div><!-- End of center div -->
+    <div id="wrap"> </div>
+    <script async src="/assets/js/uswds.min.js"></script>
+  </body>
+</html>
+
+  
+
+
+
