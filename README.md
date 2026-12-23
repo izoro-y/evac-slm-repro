@@ -1,6 +1,6 @@
 # Evac-SLM: Household Evacuation and Social Signaling Simulation
 
-Data and code accompanying the manuscript *"Social signals alter evacuation rates but rarely shift peak departure times in simulations of Hurricane Irma"*.
+Data and code accompanying the manuscript *"Small-language-model simulations show social signals alter hurricane evacuation rates without shifting departure peaks"*.
 
 ## Repository Structure
 
